@@ -9,4 +9,4 @@ We are launching **SMART**, the Spatial & Multivariate Analysis Research Team, f
 
 Our first showcase project is an [spatio-temporal analysis of NCDs in South Africa's provinces](../../../research/ncd-mortality-sa.qmd).
 
-[Placeholder: add a short note from the founders.]{.placeholder}
+SMART grew out of our work together on that project, where we saw the gaps in current methods and the research possible with a female-led, African research group. Read [our story](../../../about.qmd#our-story).

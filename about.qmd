@@ -8,11 +8,17 @@ SMART, the **Spatial & Multivariate Analysis Research Team**, is a research grou
 
 The founders are based in the Department of Statistics at the University of Pretoria and the School of Statistics and Actuarial Science at the University of the Witwatersrand. Meet them on the [Team](team.qmd) page.
 
+## Our story
+
+SMART began with a shared project. We are four early-career academics who first worked together when we received funding for a project on noncommunicable diseases (NCDs) in South Africa. Working side by side, we kept noticing the same things: gaps in the methods available for spatial and multivariate data, and how much research becomes possible when a group like ours works together.
+
+We decided to build a lab around that potential: a **female-led, African research group** developing spatial multivariate techniques and asking questions that matter here.
+
 ## Mission
 
 [Draft mission statement, for the founders to edit:]{.placeholder}
 
-> To advance statistical methods for data that vary across space and across many variables at once, and to apply them to questions that matter for public health, the environment and society.
+> To develop spatial and multivariate statistical methods as a female-led, African research team, and to apply them to questions that matter for health and society in South Africa and across the continent.
 
 ## Focus areas
 

@@ -26,6 +26,10 @@ listing:
 We research and develop statistical techniques for data that are both **spatial** and **multivariate**: many correlated outcomes, observed across places and over time.
 :::
 
+::: {.origin}
+A female-led, African research group, founded by four early-career academics who came together on a shared project on noncommunicable diseases. [Our story →](about.qmd#our-story)
+:::
+
 [Our research](research/index.qmd){.btn .btn-primary}
 [Meet the team](team.qmd){.btn .btn-outline-primary}
 :::
