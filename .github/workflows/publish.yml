@@ -43,5 +43,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Stopgap: while Settings > Pages > Source is still "Deploy from a branch", GitHub also
+      # runs a Jekyll build that publishes the README. Waiting makes this deploy land last.
+      # Remove this step once Source is set to "GitHub Actions".
+      - name: Let the branch build finish first
+        run: sleep 120
       - id: deployment
         uses: actions/deploy-pages@v4
