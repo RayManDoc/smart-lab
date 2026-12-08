@@ -1,6 +1,6 @@
 ---
 title: ""
-pagetitle: "SMART | Spatial & Multivariate Analysis Research Team"
+pagetitle: "Spatial & Multivariate Analysis Research Team"
 page-layout: full
 title-block-banner: false
 listing:
