@@ -28,7 +28,7 @@ page-layout: full
 :::
 
 ::: {.team-member}
-![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Renate Thiede (placeholder)"}
+![](assets/img/team/thiede.jpg){fig-alt="Photo of Dr Renate Thiede"}
 
 ### Dr Renate Thiede
 
