@@ -39,6 +39,7 @@ website:
         aria-label: GitHub
   page-footer:
     left: "© 2026 SMART · Spatial & Multivariate Analysis Research Team"
+    center: "Supported by the Institute for Mathematical Sciences and Applications (IMSA), University of the Witwatersrand"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:

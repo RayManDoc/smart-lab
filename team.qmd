@@ -35,7 +35,7 @@ Rene Stander’s expertise in spatial analysis, hotspot detection, and spatial s
 ### Dr Raeesa Manjoo-Docrat
 [Founder]{.role}
 
-[School of Statistics and Actuarial Sciences, University of the Witwatersrand]{.affil}
+[Senior Lecturer, School of Statistics and Actuarial Science, University of the Witwatersrand]{.affil}
 
 [Spatio-stochastic modelling of infectious diseases · applied spatial statistics]{.expertise}
 
@@ -75,7 +75,7 @@ Renate Thiede’s expertise in spatial statistics, mobility modelling, accessibi
 ### Dr Raeesa Ganey
 [Founder]{.role}
 
-[School of Statistics and Actuarial Sciences, University of the Witwatersrand]{.affil}
+[School of Statistics and Actuarial Science, University of the Witwatersrand]{.affil}
 
 [Multivariate data visualisation · biplot methodology]{.expertise}
 

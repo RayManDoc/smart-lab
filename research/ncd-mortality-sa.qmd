@@ -28,6 +28,10 @@ By investigating these questions, the project aims to generate a clearer underst
 
 [Rene Stander, Raeesa Manjoo-Docrat, Renate Thiede and Raeesa Ganey](../team.qmd).
 
+## Funding and mentorship
+
+This project is supported by the Institute for Mathematical Sciences and Applications (IMSA), University of the Witwatersrand, through grant 2026-INV-JRP-002-WITS-ManjooDocrat: *Spatio-Temporal Analysis of Noncommunicable Diseases (NCDs) at the Provincial Level in South Africa*. Prof Inger Fabris-Rotelli and other SEPIMOD mentors guide the project's planning.
+
 ## Preliminary work: exploratory spatial data analysis
 
 As a first step, the team carried out an exploratory spatial data analysis of 28 years (1997–2024) of Statistics South Africa's Mortality and Causes of Death unit records, grouped into cardiovascular disease, cancer, chronic respiratory disease and diabetes, with mid-year population estimates as denominators. The results below are preliminary.
