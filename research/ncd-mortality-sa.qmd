@@ -5,17 +5,9 @@ image: ../assets/img/research/F9_maps_2022_2024.png
 
 ## About the project
 
-This project focuses on the spatio-temporal analysis of noncommunicable diseases (NCDs) at the provincial level in South Africa. The primary objective is to investigate how the burden of NCDs has evolved over time and space, while accounting for demographic and contextual factors. The study will also conduct a scoping review comparing existing spatio-temporal modelling approaches applied to NCDs in South Africa and across the African continent.
+This project studies how the burden of noncommunicable diseases (NCDs), namely cardiovascular disease, cancer, diabetes and chronic respiratory illness, has changed across South Africa's provinces over time, while accounting for demographic and contextual factors. It maps where each disease is concentrated, identifies hot and cold spots, and asks what drives differences between population subgroups such as gender, age, rural–urban setting and socio-economic status.
 
-The analysis will address several open questions:
-
-- What is the spatial distribution of the different types of NCDs across South Africa, and how does it vary over time?
-- Which provinces or localities exhibit hot and cold spots of the prevalence of cardiovascular disease, cancer, diabetes, and chronic respiratory illnesses?
-- What are the key drivers of NCDs in different subgroups in the population (e.g., gender, age groups, rural–urban differences, socio-economic factors)?
-- How can measures of data reliability be incorporated into the modelling framework to ensure that findings are trustworthy?
-- To what extent can spatio-temporal models be used to predict the future prevalence of NCDs at the provincial level?
-
-For these research questions, novel statistical methodology will be the focus as output.
+Alongside this, the team is building data reliability into the models so that findings can be trusted, testing how well spatio-temporal models can predict future NCD burden at provincial level, and conducting a scoping review of spatio-temporal modelling of NCDs in South Africa and across Africa. The main output will be novel statistical methodology that supports evidence-based decision-making and fills methodological gaps in African NCD research.
 
 ## Preliminary work
 

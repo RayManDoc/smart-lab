@@ -2,6 +2,11 @@
 title: "Contact"
 ---
 
-We welcome collaborations and enquiries from prospective postgraduate students.
+We welcome collaborations and enquiries from prospective postgraduate students. Get in touch with any of us:
 
-Please contact any of the founders through their departments, listed on the [Team](team.qmd) page.
+| | |
+|---|---|
+| Dr Raeesa Manjoo-Docrat | [raeesa.docrat@wits.ac.za](mailto:raeesa.docrat@wits.ac.za) |
+| Dr Raeesa Ganey | [raeesa.ganey@wits.ac.za](mailto:raeesa.ganey@wits.ac.za) |
+| Dr Renate Thiede | [renate.thiede@up.ac.za](mailto:renate.thiede@up.ac.za) |
+| Dr Rene Stander | [rene.stander@up.ac.za](mailto:rene.stander@up.ac.za) |
