@@ -58,7 +58,7 @@ $font-size-root: 17px;
   &:nth-child(4) { border-top-color: $smart-amber; }
 }
 
-.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .team-member {
   text-align: center; background: #fff; border: 1px solid #eedfe3; border-radius: 10px; padding: 1.5rem 1rem 1.2rem;
   img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: .8rem; }
@@ -82,3 +82,5 @@ $font-size-root: 17px;
 video { max-width: 100%; border-radius: 6px; }
 .nav-footer-center { font-size: .85rem; opacity: .9; }
 .hero .origin { color: $smart-slate; font-size: 1rem; margin: .2rem 0 .6rem; max-width: 40rem; }
+.team-member .ri-label { display: block; margin-top: .8rem; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: $smart-teal; font-weight: 600; }
+.team-member .interests { display: block; font-size: .93rem; color: $smart-maroon; }
