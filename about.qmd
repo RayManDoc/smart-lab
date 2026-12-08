@@ -4,7 +4,7 @@ title: "About SMART"
 
 ## Who we are
 
-SMART, the **Spatial Multivariate Analysis Research Team**, is a research group focused on the research and development of spatial multivariate techniques. The lab was founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey.
+SMART, the **Spatial & Multivariate Analysis Research Team**, is a research group focused on the research and development of spatial multivariate techniques. The lab was founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey.
 
 [Placeholder: where the lab is based (university, department, city) and when it was established.]{.placeholder}
 

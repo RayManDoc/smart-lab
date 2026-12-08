@@ -1,6 +1,6 @@
 # SMART website
 
-Quarto website for **SMART, the Spatial Multivariate Analysis Research Team**.
+Quarto website for **SMART, the Spatial & Multivariate Analysis Research Team**.
 
 ## Render
 

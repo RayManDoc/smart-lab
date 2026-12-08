@@ -1,11 +1,11 @@
 ---
 title: "Welcome to SMART"
-description: "Launching the Spatial Multivariate Analysis Research Team."
+description: "Launching the Spatial & Multivariate Analysis Research Team."
 date: 2026-12-08
 categories: [lab news]
 ---
 
-We are launching **SMART**, the Spatial Multivariate Analysis Research Team, founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey.
+We are launching **SMART**, the Spatial & Multivariate Analysis Research Team, founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey.
 
 Our first showcase project is an [exploratory spatial analysis of NCD mortality across South Africa's provinces](../../../research/ncd-mortality-sa.qmd).
 

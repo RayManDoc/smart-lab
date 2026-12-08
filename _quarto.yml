@@ -8,7 +8,7 @@ project:
 
 website:
   title: "SMART"
-  description: "Spatial Multivariate Analysis Research Team: research and development of spatial multivariate techniques."
+  description: "Spatial & Multivariate Analysis Research Team: research and development of spatial multivariate techniques."
   favicon: assets/img/favicon.png
   site-url: "https://raymandoc.github.io/smart-lab/"
   open-graph: true
@@ -38,7 +38,7 @@ website:
         href: "https://github.com/raymandoc/smart-lab"
         aria-label: GitHub
   page-footer:
-    left: "© 2026 SMART · Spatial Multivariate Analysis Research Team"
+    left: "© 2026 SMART · Spatial & Multivariate Analysis Research Team"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:

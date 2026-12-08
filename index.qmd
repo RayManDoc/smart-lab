@@ -1,6 +1,6 @@
 ---
 title: ""
-pagetitle: "SMART | Spatial Multivariate Analysis Research Team"
+pagetitle: "SMART | Spatial & Multivariate Analysis Research Team"
 page-layout: full
 title-block-banner: false
 listing:
@@ -16,11 +16,11 @@ listing:
 
 ::: {.hero}
 ::: {.hero-logo}
-![](assets/img/smart-logo-full.png){fig-alt="SMART: Spatial Multivariate Analysis Research Team logo"}
+![](assets/img/smart-logo-full.png){fig-alt="SMART: Spatial & Multivariate Analysis Research Team logo"}
 :::
 
 ::: {.hero-text}
-# Spatial Multivariate Analysis Research Team
+# Spatial & Multivariate Analysis Research Team
 
 ::: {.lead}
 We research and develop statistical techniques for data that are both **spatial** and **multivariate**: many correlated outcomes, observed across places and over time.
