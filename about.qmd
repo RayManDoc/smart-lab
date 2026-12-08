@@ -2,38 +2,12 @@
 title: "About SMART"
 ---
 
-## Who we are
-
-SMART, the **Spatial & Multivariate Analysis Research Team**, is a research group focused on the research and development of spatial multivariate techniques. The lab was founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey.
-
-The founders are based in the Department of Statistics at the University of Pretoria and the School of Statistics and Actuarial Science at the University of the Witwatersrand. Meet them on the [Team](team.qmd) page.
-
 ## Our story
 
-SMART began with a shared project. We are four early-career academics who first worked together when we received funding for a project on noncommunicable diseases (NCDs) in South Africa. Working side by side, we kept noticing the same things: gaps in the methods available for spatial and multivariate data, and how much research becomes possible when a group like ours works together.
+We are four early-career academics who first worked together when we received funding for a project on noncommunicable diseases (NCDs) in South Africa. Along the way we noticed gaps in the methods available for spatial and multivariate data, and saw how much research becomes possible with a **female-led, African research group**. So we built one.
 
-We decided to build a lab around that potential: a **female-led, African research group** developing spatial multivariate techniques and asking questions that matter here.
+SMART, the Spatial & Multivariate Analysis Research Team, was founded by Dr Raeesa Manjoo-Docrat, Dr Renate Thiede, Dr Rene Stander and Dr Raeesa Ganey, based at the University of Pretoria and the University of the Witwatersrand.
 
 ## Mission
 
-[Draft mission statement, for the founders to edit:]{.placeholder}
-
-> To develop spatial and multivariate statistical methods as a female-led, African research team, and to apply them to questions that matter for health and society in South Africa and across the continent.
-
-## Focus areas
-
-[Proposed list, for the founders to confirm or replace:]{.placeholder}
-
-- **Spatial dimension reduction and visualisation** of many correlated variables observed across areas.
-- **Spatial clustering and regionalisation**: finding groups of places with similar multivariate profiles.
-- **Multivariate disease mapping and small-area estimation**, including Bayesian spatio-temporal models.
-- **Exploratory spatial data analysis (ESDA)**: global and local spatial autocorrelation, hot spots and their stability over time.
-- **Reproducible workflows** for large administrative datasets.
-
-## Funding
-
-SMART's first project is supported by the Institute for Mathematical Sciences and Applications (IMSA), University of the Witwatersrand, through grant 2026-INV-JRP-002-WITS-ManjooDocrat. See the [project page](research/ncd-mortality-sa.qmd#funding-and-mentorship) for details.
-
-## Working with us
-
-We welcome collaborations, postgraduate students and visiting researchers. See the [Contact](contact.qmd) page.
+To develop spatial and multivariate statistical methods, and to apply them to questions that matter for health and society in South Africa and across the continent.

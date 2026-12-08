@@ -2,12 +2,6 @@
 title: "Contact"
 ---
 
-We are interested in collaborations, student projects and data partnerships in spatial and multivariate statistics.
+We welcome collaborations and enquiries from prospective postgraduate students.
 
-- **Email:** [lab email address to come]{.placeholder}
-- **Address:** [department, institution and postal address to come]{.placeholder}
-- **GitHub:** [lab organisation link to come]{.placeholder}
-
-## Prospective students
-
-[Placeholder: describe available projects, entry requirements and how to apply.]{.placeholder}
+Please contact any of the founders through their departments, listed on the [Team](team.qmd) page.

@@ -12,7 +12,7 @@ website:
   favicon: assets/img/favicon.png
   site-url: "https://raymandoc.github.io/smart-lab/"
   open-graph: true
-  page-navigation: true
+  search: false
   back-to-top-navigation: true
   navbar:
     logo: assets/img/smart-logo.png
@@ -25,18 +25,10 @@ website:
         text: About
       - href: team.qmd
         text: Team
-      - href: research/index.qmd
+      - href: research/ncd-mortality-sa.qmd
         text: Research
-      - href: publications.qmd
-        text: Publications
-      - href: news/index.qmd
-        text: News
       - href: contact.qmd
         text: Contact
-    right:
-      - icon: github
-        href: "https://github.com/raymandoc/smart-lab"
-        aria-label: GitHub
   page-footer:
     left: "© 2026 SMART · Spatial & Multivariate Analysis Research Team"
     center: "Supported by the Institute for Mathematical Sciences and Applications (IMSA), University of the Witwatersrand"

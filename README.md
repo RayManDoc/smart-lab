@@ -18,25 +18,21 @@ quarto render      # builds the static site into _site/
 | File | Page |
 |---|---|
 | `_quarto.yml` | Site settings: navbar, footer, theme, fonts |
-| `index.qmd` | Home: hero, what we do, featured project, latest news |
-| `about.qmd` | Who we are, mission (draft), focus areas (proposed) |
-| `team.qmd` | Founder cards with photo, role, affiliation and bio placeholders |
-| `research/index.qmd` | Auto-listing of every project page in `research/` |
-| `research/ncd-mortality-sa.qmd` | First showcase: NCD mortality ESDA, South Africa 1997–2024 |
-| `publications.qmd` | Papers, software, talks (placeholders) |
-| `news/index.qmd`, `news/posts/` | News listing; add a folder per post |
-| `contact.qmd` | Contact details (placeholders) |
-| `assets/smart.scss` | Theme colours and component styles |
+| `index.qmd` | Home |
+| `about.qmd` | Our story and mission |
+| `team.qmd` | Founders: photo, affiliation, research interests |
+| `research/ncd-mortality-sa.qmd` | The NCD project: overview, preliminary work, funding |
+| `contact.qmd` | Contact |
+| `assets/smart.scss` | Theme colours and styles |
 | `assets/img/` | Logo, favicon, team photos, research figures |
 | `DESIGN.md` | Design rationale |
 
-Everything marked with a dashed amber box on the rendered site is a placeholder that still needs real content. Search for `placeholder` in the `.qmd` files to find them all.
+The site is deliberately small while the group is new. Publications and News pages were removed for now; they are in the git history (commit `bb624d6`) if you want them back.
 
 ## Adding content
 
-- **A new project:** copy `research/ncd-mortality-sa.qmd`, change the front matter (`title`, `description`, `date`, `image`, `categories`) and text. It appears on the Research page automatically.
-- **A news post:** create `news/posts/YYYY-MM-slug/index.qmd` with `title`, `date`, `description` and `categories`.
-- **Team photos:** put square images in `assets/img/team/` and update the image paths in `team.qmd`.
+- **A new project:** copy `research/ncd-mortality-sa.qmd`, edit it, and link it from the navbar (or restore a Research listing page once there are several projects).
+- **Team photos:** square images in `assets/img/team/`, referenced in `team.qmd`.
 
 ## Logo
 

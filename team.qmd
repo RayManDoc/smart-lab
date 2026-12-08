@@ -48,12 +48,3 @@ page-layout: full
 :::
 
 :::
-
-## Students and collaborators
-
-[Placeholder: postgraduate students, postdocs and collaborators will be listed here.]{.placeholder}
-
-::: {.callout-note collapse="true"}
-## How to update a profile
-Replace `assets/img/team/placeholder.svg` with a square photo (e.g. `assets/img/team/manjoo-docrat.jpg`, at least 300 × 300 px), then edit the affiliation and research interests in `team.qmd`. Links to ORCID, Google Scholar or a university page can go under each bio.
-:::

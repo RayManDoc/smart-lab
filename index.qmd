@@ -3,15 +3,6 @@ title: ""
 pagetitle: "Spatial & Multivariate Analysis Research Team"
 page-layout: full
 title-block-banner: false
-listing:
-  id: latest-news
-  contents: news/posts
-  sort: "date desc"
-  type: table
-  max-items: 3
-  fields: [date, title, description]
-  sort-ui: false
-  filter-ui: false
 ---
 
 ::: {.hero}
@@ -23,38 +14,19 @@ listing:
 # Spatial & Multivariate Analysis Research Team
 
 ::: {.lead}
-We research and develop statistical techniques for data that are both **spatial** and **multivariate**: many correlated outcomes, observed across places and over time.
+We develop statistical methods for data that are both **spatial** and **multivariate**.
 :::
 
 ::: {.origin}
-A female-led, African research group, founded by four early-career academics who came together on a shared project on noncommunicable diseases. [Our story →](about.qmd#our-story)
+A female-led, African research group founded by four early-career academics at the University of Pretoria and the University of the Witwatersrand.
 :::
 
-[Our research](research/index.qmd){.btn .btn-primary}
+[About us](about.qmd){.btn .btn-primary}
 [Meet the team](team.qmd){.btn .btn-outline-primary}
 :::
 :::
 
-## What we do {.section-title}
-
-::: {.card-grid}
-::: {.smart-card}
-### Methods
-Developing spatial multivariate techniques: ways to summarise, cluster, model and map several related variables at once while respecting where the data come from.
-:::
-
-::: {.smart-card}
-### Applications
-Applying these methods to real problems, starting with the geography of non-communicable disease mortality in South Africa.
-:::
-
-::: {.smart-card}
-### Open tools
-Sharing reproducible code, data pipelines and teaching material so that others can use and check our work.
-:::
-:::
-
-## Featured project {.section-title}
+## Current project {.section-title}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -65,15 +37,8 @@ Sharing reproducible code, data pipelines and teaching material so that others c
 ::: {.column width="40%"}
 ### Spatio-temporal analysis of NCDs in South Africa's provinces
 
-How has the burden of noncommunicable diseases evolved over time and space in South Africa? The project develops novel spatio-temporal methodology to map NCDs, find hot and cold spots, explain differences between subgroups, account for data reliability and predict future burden. Preliminary work analyses 28 years of Stats SA cause-of-death records.
+How has the burden of noncommunicable diseases changed across South Africa's provinces over time, and what new methods do we need to study it?
 
-[Read about the project →](research/ncd-mortality-sa.qmd)
+[Read more →](research/ncd-mortality-sa.qmd)
 :::
 ::::
-
-## Latest news {.section-title}
-
-:::{#latest-news}
-:::
-
-[All news →](news/index.qmd)
