@@ -1,0 +1,69 @@
+---
+title: "NCD mortality across South Africa's provinces, 1997–2024"
+description: "Exploratory spatial data analysis of 28 years of Stats SA cause-of-death records for the four main non-communicable diseases."
+date: 2026-12-07
+image: ../assets/img/research/F9_maps_2022_2024.png
+categories: [ESDA, disease mapping, spatio-temporal, South Africa]
+toc: true
+---
+
+## Overview
+
+This project studies how death rates from non-communicable diseases (NCDs) differ across South Africa's nine provinces and how those differences changed between 1997 and 2024. It uses Statistics South Africa's Mortality and Causes of Death unit records, grouped into cardiovascular disease, cancer, chronic respiratory disease and diabetes, with mid-year population estimates as denominators.
+
+## Approach
+
+- Age-standardised rates (WHO 2000–2025 standard) by province, sex, cause group and year, with deaths from ill-defined causes (ICD-10 R00–R99) redistributed over well-defined causes.
+- Global and local spatial autocorrelation (Moran's I, Geary's C, LISA, Getis-Ord Gi*) and profile clustering of provinces.
+- Decomposition of the change in deaths into population growth, ageing and rate change; convergence analysis; the SDG 3.4.1 indicator of premature NCD mortality.
+- Bayesian spatio-temporal smoothing of rates, with exceedance probabilities.
+
+## Key findings
+
+- The national All-NCD age-standardised rate peaked at about 752 per 100,000 in 2003 and fell to about 531 by 2024 (2024 is provisional).
+- NCD deaths still rose, because the population grew and aged faster than rates fell.
+- The geography is persistent: the Northern Cape and Free State had the highest rates for most of the period; diabetes is the main exception to the falling trend.
+- The probability of dying from the four main NCDs between ages 30 and 70 fell from about 24% to 19% in women and from 32% to 24% in men between 2002 and 2023.
+- Provinces with more ill-defined death certificates record lower NCD rates, so data quality must be accounted for when comparing places.
+
+## Figures
+
+::: {.panel-tabset}
+### Maps, 2022–2024
+![Age-standardised NCD death rates by province, 2022–2024.](../assets/img/research/F9_maps_2022_2024.png){fig-alt="Choropleth maps of NCD death rates by province"}
+
+### Local clusters
+![Local indicators of spatial association (LISA) and Gi* hot spots, 2022–2024.](../assets/img/research/E2_lisa_gi_2022_2024.png){fig-alt="Maps of LISA clusters and Gi star hot spots by province"}
+
+### Province × year
+![Each province's rate relative to the national rate, by year.](../assets/img/research/S1_heatmap_relative_province_year.png){fig-alt="Heatmap of relative NCD rates by province and year"}
+
+### Age and time
+![Lexis surface of All-NCD death rates by age, year and sex.](../assets/img/research/S3b_lexis_all_ncd_by_sex.png){fig-alt="Lexis surface of NCD death rates"}
+
+### Model
+![Posterior probability that a province's smoothed rate exceeds the national rate (ages 30+).](../assets/img/research/M2_model_exceedance_probability.png){fig-alt="Exceedance probability maps from the spatio-temporal model"}
+
+### Data quality
+![How the All-NCD rate changes with the treatment of ill-defined deaths and completeness.](../assets/img/research/F1_basis_ladder_all_ncd.png){fig-alt="Line chart comparing rate bases"}
+:::
+
+## Animation
+
+All-NCD age-standardised death rates by province and sex, year by year.
+
+```{=html}
+<video controls preload="metadata" poster="../assets/img/research/A1_map_all_ncd_by_sex_lastframe.png" aria-label="Animated map of NCD death rates by province and sex, 1997 to 2024">
+  <source src="../assets/img/research/A1_map_all_ncd_by_sex.mp4" type="video/mp4">
+</video>
+```
+
+## Caveats
+
+Populations for 1997–2001 are modelled, 2024 data are provisional, deaths are assigned to the province where they occurred, and about 19% of deaths in 2023 had an ill-defined cause.
+
+## Outputs
+
+[Placeholder: link the full ESDA report, any papers, talks or posters, and the code repository once they are ready to share publicly.]{.placeholder}
+
+Data source: Statistics South Africa, Mortality and Causes of Death microdata, 1997–2024.

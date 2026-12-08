@@ -1,0 +1,55 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/img/research/*.mp4
+    - assets/img/smart-logo-full.png
+    - assets/img/research/*_lastframe.png
+
+website:
+  title: "SMART"
+  description: "Spatial Multivariate Analysis Research Team: research and development of spatial multivariate techniques."
+  favicon: assets/img/favicon.png
+  site-url: "https://raymandoc.github.io/smart-lab/"
+  open-graph: true
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    logo: assets/img/smart-logo.png
+    logo-alt: "SMART logo"
+    title: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: team.qmd
+        text: Team
+      - href: research/index.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: news/index.qmd
+        text: News
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: "https://github.com/raymandoc/smart-lab"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 SMART · Spatial Multivariate Analysis Research Team"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/smart.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    mainfont: "Source Sans 3"
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">

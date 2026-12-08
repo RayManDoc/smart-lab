@@ -1,0 +1,22 @@
+---
+title: "Publications and outputs"
+---
+
+[No publications are listed yet. Add papers, preprints, software, talks and reports here as they appear.]{.placeholder}
+
+## Papers
+
+[Placeholder]{.placeholder}
+
+## Software and data
+
+[Placeholder]{.placeholder}
+
+## Talks and posters
+
+[Placeholder]{.placeholder}
+
+::: {.callout-tip collapse="true"}
+## Managing publications with BibTeX
+To generate this list automatically, add a `publications.bib` file and put `bibliography: publications.bib` and `nocite: '@*'` in this page's front matter. Quarto will then format every entry.
+:::

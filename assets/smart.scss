@@ -1,0 +1,77 @@
+/*-- scss:defaults --*/
+// SMART palette, sampled from the lab logo's lettering
+$smart-maroon: #8A0629;   // "S" and tagline: headings, navbar text, footer
+$smart-teal:   #02969A;   // "M": accents, card rules
+$smart-purple: #8E4481;   // "A"
+$smart-amber:  #F5AD06;   // "R": accent rules
+$smart-coral:  #F36247;   // "T"
+$smart-link:   #00767A;   // darker teal so links pass WCAG AA on white
+$smart-ochre:  $smart-amber;
+$smart-blush:  #FBEFEF;   // pale pink Africa: soft panels
+$smart-slate:  #5B5560;   // muted text
+
+$primary:   $smart-maroon;
+$secondary: $smart-slate;
+$body-color: #2a2228;
+$link-color: $smart-link;
+$navbar-bg: #ffffff;
+$navbar-fg: $smart-maroon;
+$navbar-hl: $smart-ochre;
+$footer-bg: $smart-maroon;
+$footer-fg: #f6e6ea;
+$headings-font-family: "Lexend", "Source Sans 3", sans-serif;
+$headings-color: $smart-maroon;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 4px solid transparent; border-image: linear-gradient(90deg, $smart-maroon 0 20%, $smart-teal 20% 40%, $smart-purple 40% 60%, $smart-amber 60% 80%, $smart-coral 80% 100%) 1; box-shadow: 0 1px 6px rgba(129,2,38,.06); }
+.navbar-brand img { max-height: 50px; }
+.navbar-title { font-family: "Lexend", sans-serif; font-weight: 700; letter-spacing: .04em; color: $smart-maroon !important; }
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(220px, 340px) 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  background: linear-gradient(135deg, #ffffff 0%, $smart-blush 100%);
+  padding: 2.5rem 2rem;
+  margin: 0 0 2.5rem;
+  border-bottom: 4px solid $smart-ochre;
+  border-radius: 8px;
+  .hero-logo img { width: 100%; height: auto; }
+  h1 { font-size: 2.2rem; margin: 0 0 .8rem; }
+  .lead { max-width: 40rem; font-size: 1.2rem; }
+  .btn { margin: .6rem .5rem 0 0; }
+  @media (max-width: 768px) { grid-template-columns: 1fr; text-align: center; .hero-logo img { max-width: 260px; } }
+}
+
+.section-title { border-left: 5px solid $smart-ochre; padding-left: .7rem; margin-top: 2.5rem; }
+
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+.smart-card {
+  background: $smart-blush; border-radius: 8px; padding: 1.25rem 1.4rem; border-top: 4px solid $smart-maroon;
+  h3 { margin-top: 0; font-size: 1.15rem; }
+  p:last-child { margin-bottom: 0; }
+  &:nth-child(2) { border-top-color: $smart-teal; }
+  &:nth-child(3) { border-top-color: $smart-purple; }
+  &:nth-child(4) { border-top-color: $smart-amber; }
+}
+
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.team-member {
+  text-align: center; background: #fff; border: 1px solid #eedfe3; border-radius: 10px; padding: 1.5rem 1rem 1.2rem;
+  img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: .8rem; }
+  h3 { font-size: 1.1rem; margin: 0 0 .2rem; }
+  .role { color: $smart-link; font-weight: 600; font-size: .95rem; }
+  .affil, .bio { font-size: .92rem; }
+}
+
+.placeholder {
+  background: #fef6e0; border: 1px dashed darken($smart-amber, 8%); border-radius: 4px; padding: 0 .35rem; font-size: .9em; color: #6b3d05;
+}
+
+.btn-primary { color: #fff; }
+.btn-outline-primary:hover { color: #fff; }
+.figure-caption, figcaption { color: $smart-slate; }
+video { max-width: 100%; border-radius: 6px; }

@@ -1,0 +1,13 @@
+---
+title: "Research"
+listing:
+  contents: "*.qmd"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, categories]
+  image-height: 220px
+---
+
+SMART develops spatial multivariate techniques and applies them to real data. Each project below has its own page with methods, key findings and outputs.
+
+[More projects will be added as the lab's work grows.]{.placeholder}

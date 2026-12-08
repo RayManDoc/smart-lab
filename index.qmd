@@ -1,0 +1,75 @@
+---
+title: ""
+pagetitle: "SMART | Spatial Multivariate Analysis Research Team"
+page-layout: full
+title-block-banner: false
+listing:
+  id: latest-news
+  contents: news/posts
+  sort: "date desc"
+  type: table
+  max-items: 3
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.hero}
+::: {.hero-logo}
+![](assets/img/smart-logo-full.png){fig-alt="SMART: Spatial Multivariate Analysis Research Team logo"}
+:::
+
+::: {.hero-text}
+# Spatial Multivariate Analysis Research Team
+
+::: {.lead}
+We research and develop statistical techniques for data that are both **spatial** and **multivariate**: many correlated outcomes, observed across places and over time.
+:::
+
+[Our research](research/index.qmd){.btn .btn-primary}
+[Meet the team](team.qmd){.btn .btn-outline-primary}
+:::
+:::
+
+## What we do {.section-title}
+
+::: {.card-grid}
+::: {.smart-card}
+### Methods
+Developing spatial multivariate techniques: ways to summarise, cluster, model and map several related variables at once while respecting where the data come from.
+:::
+
+::: {.smart-card}
+### Applications
+Applying these methods to real problems, starting with the geography of non-communicable disease mortality in South Africa.
+:::
+
+::: {.smart-card}
+### Open tools
+Sharing reproducible code, data pipelines and teaching material so that others can use and check our work.
+:::
+:::
+
+## Featured project {.section-title}
+
+:::: {.columns}
+::: {.column width="55%"}
+![](assets/img/research/F9_maps_2022_2024.png){fig-alt="Maps of age-standardised NCD death rates by South African province, 2022 to 2024" .img-fluid}
+:::
+::: {.column width="5%"}
+:::
+::: {.column width="40%"}
+### NCD mortality across South Africa's provinces, 1997–2024
+
+An exploratory spatial data analysis of 28 years of Stats SA cause-of-death records: age-standardised rates, spatial autocorrelation, local clusters and Bayesian smoothing for cardiovascular disease, cancer, chronic respiratory disease and diabetes.
+
+[Read about the project →](research/ncd-mortality-sa.qmd)
+:::
+::::
+
+## Latest news {.section-title}
+
+:::{#latest-news}
+:::
+
+[All news →](news/index.qmd)

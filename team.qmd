@@ -1,0 +1,63 @@
+---
+title: "Team"
+page-layout: full
+---
+
+## Founders
+
+::: {.team-grid}
+
+::: {.team-member}
+![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Raeesa Manjoo-Docrat (placeholder)"}
+
+### Dr Raeesa Manjoo-Docrat
+[Founder]{.role}
+
+[Affiliation to come]{.affil .placeholder}
+
+[Short bio and research interests to come.]{.bio .placeholder}
+:::
+
+::: {.team-member}
+![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Renate Thiede (placeholder)"}
+
+### Dr Renate Thiede
+[Founder]{.role}
+
+[Affiliation to come]{.affil .placeholder}
+
+[Short bio and research interests to come.]{.bio .placeholder}
+:::
+
+::: {.team-member}
+![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Rene Stander (placeholder)"}
+
+### Dr Rene Stander
+[Founder]{.role}
+
+[Affiliation to come]{.affil .placeholder}
+
+[Short bio and research interests to come.]{.bio .placeholder}
+:::
+
+::: {.team-member}
+![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Raeesa Ganey (placeholder)"}
+
+### Dr Raeesa Ganey
+[Founder]{.role}
+
+[Affiliation to come]{.affil .placeholder}
+
+[Short bio and research interests to come.]{.bio .placeholder}
+:::
+
+:::
+
+## Students and collaborators
+
+[Placeholder: postgraduate students, postdocs and collaborators will be listed here.]{.placeholder}
+
+::: {.callout-note collapse="true"}
+## How to update a profile
+Replace `assets/img/team/placeholder.svg` with a square photo (e.g. `assets/img/team/manjoo-docrat.jpg`, at least 300 × 300 px), then edit the role, affiliation and bio text in `team.qmd`. Links to ORCID, Google Scholar or a university page can go under each bio.
+:::
