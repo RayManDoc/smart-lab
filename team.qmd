@@ -18,7 +18,7 @@ page-layout: full
 :::
 
 ::: {.team-member}
-![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Raeesa Manjoo-Docrat (placeholder)"}
+![](assets/img/team/manjoo-docrat.jpg){fig-alt="Photo of Dr Raeesa Manjoo-Docrat"}
 
 ### Dr Raeesa Manjoo-Docrat
 
@@ -38,7 +38,7 @@ page-layout: full
 :::
 
 ::: {.team-member}
-![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Raeesa Ganey (placeholder)"}
+![](assets/img/team/ganey.jpg){fig-alt="Photo of Dr Raeesa Ganey"}
 
 ### Dr Raeesa Ganey
 
