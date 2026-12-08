@@ -5,7 +5,29 @@ page-layout: full
 
 ## Founders
 
+SMART's founders are based at the University of Pretoria and the University of the Witwatersrand. Each brings a different strand of spatial and multivariate expertise to the lab's first project, on the [spatio-temporal analysis of NCDs in South Africa's provinces](research/ncd-mortality-sa.qmd).
+
 ::: {.team-grid}
+
+::: {.team-member}
+![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Rene Stander (placeholder)"}
+
+### Dr Rene Stander
+[Founder]{.role}
+
+[Department of Statistics, University of Pretoria]{.affil}
+
+[Spatial analysis · hotspot detection · spatial similarity measures]{.expertise}
+
+::: {.bio}
+Rene is an early-career researcher who recently completed her PhD in Mathematical Statistics with specialisation in spatial analysis. Her research area focuses on hotspot detection and prediction as well as spatial similarity measures.
+:::
+
+::: {.project-role}
+#### Role in the NCD project
+Rene Stander’s expertise in spatial analysis, hotspot detection, and spatial similarity measures directly supports the identification and comparison of spatial clusters of NCD burden across provinces. Her methodological work on hotspot detection aligns closely with the project’s objectives of identifying hot and cold spots and developing improved spatial indicators. Participation in this project will further strengthen her methodological research portfolio and extend her work into spatio-temporal and public health applications.
+:::
+:::
 
 ::: {.team-member}
 ![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Raeesa Manjoo-Docrat (placeholder)"}
@@ -13,9 +35,18 @@ page-layout: full
 ### Dr Raeesa Manjoo-Docrat
 [Founder]{.role}
 
-[Affiliation to come]{.affil .placeholder}
+[School of Statistics and Actuarial Sciences, University of the Witwatersrand]{.affil}
 
-[Short bio and research interests to come.]{.bio .placeholder}
+[Spatio-stochastic modelling of infectious diseases · applied spatial statistics]{.expertise}
+
+::: {.bio}
+Raeesa is an early-career researcher with a PhD in the spatio-stochastic modelling of infectious diseases. Her research areas include the modelling of infectious diseases and the application of spatial statistics.
+:::
+
+::: {.project-role}
+#### Role in the NCD project
+Raeesa Manjoo-Docrat’s background in spatio-stochastic modelling of infectious diseases and applied spatial statistics positions her to lead the spatio-temporal modelling and disease mapping components of the project. Her experience with hierarchical and stochastic disease models supports the development of robust province-level NCD models incorporating uncertainty and dependence. The project extends her modelling expertise from infectious to noncommunicable diseases, broadening her research impact and interdisciplinary collaborations.
+:::
 :::
 
 ::: {.team-member}
@@ -24,20 +55,18 @@ page-layout: full
 ### Dr Renate Thiede
 [Founder]{.role}
 
-[Affiliation to come]{.affil .placeholder}
+[Department of Statistics, University of Pretoria]{.affil}
 
-[Short bio and research interests to come.]{.bio .placeholder}
+[Spatial statistics · mobility modelling · accessibility analysis · geoinformatics]{.expertise}
+
+::: {.bio}
+Renate is an early-career researcher with a PhD in Mathematical Statistics specialised in spatial statistics. Her research interests include spatial mobility modelling, accessibility analysis and geoinformatics.
 :::
 
-::: {.team-member}
-![](assets/img/team/placeholder.svg){fig-alt="Photo of Dr Rene Stander (placeholder)"}
-
-### Dr Rene Stander
-[Founder]{.role}
-
-[Affiliation to come]{.affil .placeholder}
-
-[Short bio and research interests to come.]{.bio .placeholder}
+::: {.project-role}
+#### Role in the NCD project
+Renate Thiede’s expertise in spatial statistics, mobility modelling, accessibility analysis, and geoinformatics supports the integration of spatial covariates, accessibility measures, and geographic context into the modelling framework. Her skills contribute to linking NCD patterns with spatial inequality and service access indicators. The project provides a strong applied platform for extending her spatial methodological work into health and policy-relevant settings.
+:::
 :::
 
 ::: {.team-member}
@@ -46,9 +75,18 @@ page-layout: full
 ### Dr Raeesa Ganey
 [Founder]{.role}
 
-[Affiliation to come]{.affil .placeholder}
+[School of Statistics and Actuarial Sciences, University of the Witwatersrand]{.affil}
 
-[Short bio and research interests to come.]{.bio .placeholder}
+[Multivariate data visualisation · biplot methodology]{.expertise}
+
+::: {.bio}
+Raeesa is a researcher with a PhD in Statistics specialising in multivariate data visualisation. Her research focuses on biplots, including theoretical developments and practical tools in R for high-dimensional and dynamic data.
+:::
+
+::: {.project-role}
+#### Role in the NCD project
+Raeesa Ganey’s research in multivariate data visualisation and biplot methodology contributes to the high-dimensional exploratory and interpretive components of the project. Her expertise supports the visualisation and interpretation of complex multivariate spatial and spatio-temporal outputs, including subgroup and driver analyses. The project offers an opportunity to extend advanced visualisation methods to spatial health data and dynamic disease patterns.
+:::
 :::
 
 :::
@@ -59,5 +97,5 @@ page-layout: full
 
 ::: {.callout-note collapse="true"}
 ## How to update a profile
-Replace `assets/img/team/placeholder.svg` with a square photo (e.g. `assets/img/team/manjoo-docrat.jpg`, at least 300 × 300 px), then edit the role, affiliation and bio text in `team.qmd`. Links to ORCID, Google Scholar or a university page can go under each bio.
+Replace `assets/img/team/placeholder.svg` with a square photo (e.g. `assets/img/team/manjoo-docrat.jpg`, at least 300 × 300 px), then edit the role, expertise line, affiliation and bio text in `team.qmd`. Links to ORCID, Google Scholar or a university page can go under each bio.
 :::

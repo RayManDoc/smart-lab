@@ -59,9 +59,9 @@ Sharing reproducible code, data pipelines and teaching material so that others c
 ::: {.column width="5%"}
 :::
 ::: {.column width="40%"}
-### NCD mortality across South Africa's provinces, 1997–2024
+### Spatio-temporal analysis of NCDs in South Africa's provinces
 
-An exploratory spatial data analysis of 28 years of Stats SA cause-of-death records: age-standardised rates, spatial autocorrelation, local clusters and Bayesian smoothing for cardiovascular disease, cancer, chronic respiratory disease and diabetes.
+How has the burden of noncommunicable diseases evolved over time and space in South Africa? The project develops novel spatio-temporal methodology to map NCDs, find hot and cold spots, explain differences between subgroups, account for data reliability and predict future burden. Preliminary work analyses 28 years of Stats SA cause-of-death records.
 
 [Read about the project →](research/ncd-mortality-sa.qmd)
 :::
