@@ -1,0 +1,62 @@
+<div id="smart-intro" aria-hidden="true">
+  <div class="si-stage">
+    <svg class="si-flower" viewBox="-100 -100 200 200" width="190" height="190">
+      <g class="si-petals">
+        <ellipse class="si-p p1" cx="0" cy="-42" rx="30" ry="44" fill="#E8336B"/>
+        <ellipse class="si-p p2" cx="0" cy="-42" rx="30" ry="44" fill="#F56C4E" transform="rotate(72)"/>
+        <ellipse class="si-p p3" cx="0" cy="-42" rx="30" ry="44" fill="#F5AD06" transform="rotate(144)"/>
+        <ellipse class="si-p p4" cx="0" cy="-42" rx="30" ry="44" fill="#2FB3B5" transform="rotate(216)"/>
+        <ellipse class="si-p p5" cx="0" cy="-42" rx="30" ry="44" fill="#B05BA3" transform="rotate(288)"/>
+      </g>
+      <g class="si-dots" fill="#8A0629">
+        <circle cx="0" cy="-58" r="4"/><circle cx="55" cy="-18" r="4"/><circle cx="34" cy="47" r="4"/>
+        <circle cx="-34" cy="47" r="4"/><circle cx="-55" cy="-18" r="4"/>
+      </g>
+      <g class="si-arrows" stroke="#8A0629" stroke-width="3" stroke-linecap="round">
+        <line x1="0" y1="0" x2="0" y2="-44"/><line x1="0" y1="0" x2="42" y2="-14"/><line x1="0" y1="0" x2="26" y2="36"/>
+        <line x1="0" y1="0" x2="-26" y2="36"/><line x1="0" y1="0" x2="-42" y2="-14"/>
+      </g>
+      <circle class="si-core" r="9" fill="#8A0629"/>
+    </svg>
+    <div class="si-word">
+      <span style="color:#8A0629">S</span><span style="color:#02969A">M</span><span style="color:#8E4481">A</span><span style="color:#F5AD06">R</span><span style="color:#F36247">T</span>
+    </div>
+    <div class="si-tag">Spatial &amp; Multivariate Analysis Research Team</div>
+  </div>
+</div>
+<style>
+#smart-intro{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 50% 45%,#fff 0%,#FBEFEF 70%);display:flex;align-items:center;justify-content:center;cursor:pointer;animation:si-out .6s ease-in 3.1s forwards}
+#smart-intro .si-stage{text-align:center}
+.si-flower{overflow:visible;display:block;margin:0 auto}
+.si-petals{transform-origin:0 0;animation:si-spin 2.4s cubic-bezier(.2,.8,.2,1) both}
+.si-p{opacity:.82;mix-blend-mode:multiply;transform-box:view-box;transform-origin:0 0;animation:si-bloom .7s cubic-bezier(.34,1.56,.64,1) both}
+.si-p.p1{animation-delay:.15s}.si-p.p2{animation-delay:.3s}.si-p.p3{animation-delay:.45s}.si-p.p4{animation-delay:.6s}.si-p.p5{animation-delay:.75s}
+.si-p.p2{transform:rotate(72deg)}.si-p.p3{transform:rotate(144deg)}.si-p.p4{transform:rotate(216deg)}.si-p.p5{transform:rotate(288deg)}
+.si-p.p1{--r:0deg}.si-p.p2{--r:72deg}.si-p.p3{--r:144deg}.si-p.p4{--r:216deg}.si-p.p5{--r:288deg}
+.si-core{animation:si-pop .5s cubic-bezier(.34,1.56,.64,1) both}
+.si-arrows line{stroke-dasharray:50;stroke-dashoffset:50;animation:si-draw .5s ease-out 1s forwards}
+@keyframes si-draw{to{stroke-dashoffset:0}}
+.si-dots circle{opacity:0;animation:si-fade .4s ease-out 1.4s forwards}
+.si-word{font-family:"Lexend",sans-serif;font-weight:700;font-size:clamp(3rem,10vw,5.5rem);letter-spacing:.02em;line-height:1;margin-top:.6rem}
+.si-word span{display:inline-block;opacity:0;animation:si-drop .55s cubic-bezier(.34,1.56,.64,1) forwards}
+.si-word span:nth-child(1){animation-delay:1.2s}.si-word span:nth-child(2){animation-delay:1.32s}.si-word span:nth-child(3){animation-delay:1.44s}.si-word span:nth-child(4){animation-delay:1.56s}.si-word span:nth-child(5){animation-delay:1.68s}
+.si-tag{font-family:"Lexend",sans-serif;color:#8A0629;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(.7rem,2vw,.9rem);margin-top:.8rem;opacity:0;animation:si-fade .6s ease-out 2.1s forwards}
+@keyframes si-bloom{from{transform:rotate(var(--r)) scale(0)}to{transform:rotate(var(--r)) scale(1)}}
+@keyframes si-spin{from{transform:rotate(-90deg)}to{transform:rotate(0)}}
+@keyframes si-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+@keyframes si-fade{to{opacity:1}}
+@keyframes si-drop{0%{opacity:0;transform:translateY(-40px) scale(.6)}100%{opacity:1;transform:none}}
+@keyframes si-out{to{opacity:0;visibility:hidden}}
+#smart-intro.si-done{display:none}
+@media (prefers-reduced-motion: reduce){#smart-intro{display:none}}
+</style>
+<script>
+(function(){
+  var el=document.getElementById('smart-intro'); if(!el) return; document.body.appendChild(el);
+  try{ if(sessionStorage.getItem('smartIntroSeen')){ el.classList.add('si-done'); return; } sessionStorage.setItem('smartIntroSeen','1'); }catch(e){}
+  function done(){ el.classList.add('si-done'); }
+  el.addEventListener('click',done);
+  document.addEventListener('keydown',done,{once:true});
+  el.addEventListener('animationend',function(e){ if(e.animationName==='si-out') done(); });
+})();
+</script>

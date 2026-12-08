@@ -3,6 +3,7 @@ title: ""
 pagetitle: "Spatial & Multivariate Analysis Research Team"
 page-layout: full
 title-block-banner: false
+include-before-body: assets/intro.html
 ---
 
 ::: {.hero}
